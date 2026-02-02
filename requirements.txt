@@ -1,0 +1,6 @@
+fastapi #API framework
+uvicorn #web server
+pydantic #data validation
+google-genai #Google Generative AI SDK
+python-jose[cryptography]
+python-dotenv
